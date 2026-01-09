@@ -1,0 +1,20 @@
+{
+    "tickets": [
+        {
+            "id": "20321bd5-2dd6-4c46-9094-e637b2bf0df9",
+            "description": "Computador não liga",
+            "user_name": "Lucas Rodrigues",
+            "status": "closed",
+            "create_at": "2026-01-06T16:26:08.714Z",
+            "updated_at": "2026-01-06T16:26:08.714Z"
+        },
+        {
+            "id": "564375f8-9968-49c3-a626-eace0448d57b",
+            "description": "Troca de mouse",
+            "user_name": "Mateus Araujo",
+            "status": "open",
+            "create_at": "2026-01-06T16:39:10.266Z",
+            "updated_at": "2026-01-06T16:39:10.266Z"
+        }
+    ]
+}

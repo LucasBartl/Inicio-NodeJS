@@ -1,0 +1,5 @@
+Create - criar 
+index - listar
+update - atualizar 
+remove - remover
+show - exibir um unico registro 

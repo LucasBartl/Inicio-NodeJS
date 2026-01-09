@@ -1,0 +1,12 @@
+{
+  "name": "api-tickets",
+  "version": "1.0.0",
+  "description": "Api de gerenciamento de chamados",
+  "main": "SRC/server.js",
+  "type":"module",
+  "scripts": {
+    "dev": "node --watch  SRC/server.js"
+  },
+  "author": "Lucas Bartl",
+  "license": "ISC"
+}
